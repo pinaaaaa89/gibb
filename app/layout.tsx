@@ -18,7 +18,7 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: "Happy Valentine L",
+  title: "Maap ya sayangg",
   description: "A special Valentine's gift for L ❤️",
 };
 
